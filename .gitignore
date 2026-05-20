@@ -7,3 +7,8 @@ dist
 .vercel
 *.log
 .DS_Store
+
+# scraping workspace (raw scraped data + originals — not for repo)
+scripts/_data/
+scripts/_cache/
+tsconfig.tsbuildinfo
