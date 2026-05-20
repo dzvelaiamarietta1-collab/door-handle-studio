@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #0b0c0f; color: #e8e9ec; }
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors;
+}
+.btn-primary { @apply bg-accent text-ink hover:bg-accent/90; }
+.btn-ghost { @apply bg-panel border border-line hover:border-accent/40; }
+
+.tile {
+  @apply relative aspect-square rounded-xl border border-line bg-panel overflow-hidden cursor-pointer
+         hover:border-accent/50 transition-colors;
+}
+.tile.selected { @apply border-accent ring-2 ring-accent/40; }
+
+.scrollbar-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #2a2d35; border-radius: 8px; }
+
+/* prevent body scroll while dragging on touch */
+.touch-none { touch-action: none; }
